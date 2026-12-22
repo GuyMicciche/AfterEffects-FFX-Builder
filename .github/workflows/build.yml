@@ -58,6 +58,7 @@ jobs:
         with:
           name: FFXBuilder-${{ matrix.name }}
           path: FFXBuilder-${{ matrix.name }}.zip
+          retention-days: 3
 
       - name: Release
         uses: softprops/action-gh-release@v2
